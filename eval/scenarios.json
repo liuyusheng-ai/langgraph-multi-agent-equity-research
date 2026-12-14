@@ -1,0 +1,8 @@
+[
+  {"id": "A-growth-faults", "ticker": "DEMO-A", "question": "评估示例智造的成长质量与估值风险", "fault_rate": 0.3, "seed": 11, "expect_conflict": false, "expect_gaps": []},
+  {"id": "B-conflict-faults", "ticker": "DEMO-B", "question": "示例消费的经营是否在恶化？渠道扩张能否抵消成本和库存压力", "fault_rate": 0.3, "seed": 12, "expect_conflict": true, "expect_gaps": []},
+  {"id": "C-gaps-faults", "ticker": "DEMO-C", "question": "亏损阶段的示例创新药现金流与估值怎么看", "fault_rate": 0.3, "seed": 13, "expect_conflict": false, "expect_gaps": ["news", "valuation"]},
+  {"id": "A-clean", "ticker": "DEMO-A", "question": "示例智造的现金流质量如何", "fault_rate": 0.0, "seed": 21, "expect_conflict": false, "expect_gaps": []},
+  {"id": "B-clean", "ticker": "DEMO-B", "question": "示例消费近期新闻里有哪些分歧", "fault_rate": 0.0, "seed": 22, "expect_conflict": true, "expect_gaps": []},
+  {"id": "C-clean", "ticker": "DEMO-C", "question": "示例创新药的行业空间与竞争格局", "fault_rate": 0.0, "seed": 23, "expect_conflict": false, "expect_gaps": ["news", "valuation"]}
+]

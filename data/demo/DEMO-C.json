@@ -1,0 +1,35 @@
+{
+  "ticker": "DEMO-C",
+  "name": "示例创新药股份有限公司",
+  "fictional": true,
+  "industry": "创新药",
+  "as_of": "2026-06-30",
+  "documents": [
+    {"id": "C-AR2025", "title": "2025 年年度报告", "kind": "annual_report", "date": "2026-03-31", "publisher": "示例创新药（虚构）"},
+    {"id": "C-IND", "title": "2025 中国创新药产业蓝皮书", "kind": "industry", "date": "2026-02-28", "publisher": "示例研究院（虚构）"},
+    {"id": "C-MKT", "title": "行情数据（2026-06-30 收盘）", "kind": "market", "date": "2026-06-30", "publisher": "示例行情（虚构）"}
+  ],
+  "facts": [
+    {"id": "C-REV-2024", "cat": "fin", "key": "revenue", "metric": "营业收入", "period": "2024", "value": 6.2, "unit": "亿元", "doc": "C-AR2025", "loc": "主要会计数据"},
+    {"id": "C-REV-2025", "cat": "fin", "key": "revenue", "metric": "营业收入", "period": "2025", "value": 9.8, "unit": "亿元", "doc": "C-AR2025", "loc": "主要会计数据"},
+    {"id": "C-GM-2024", "cat": "fin", "key": "gross_margin", "metric": "毛利率", "period": "2024", "value": 82.0, "unit": "%", "doc": "C-AR2025", "loc": "主营业务分析"},
+    {"id": "C-GM-2025", "cat": "fin", "key": "gross_margin", "metric": "毛利率", "period": "2025", "value": 84.5, "unit": "%", "doc": "C-AR2025", "loc": "主营业务分析"},
+    {"id": "C-NP-2024", "cat": "fin", "key": "net_profit", "metric": "归母净利润", "period": "2024", "value": -4.5, "unit": "亿元", "doc": "C-AR2025", "loc": "主要会计数据"},
+    {"id": "C-NP-2025", "cat": "fin", "key": "net_profit", "metric": "归母净利润", "period": "2025", "value": -2.1, "unit": "亿元", "doc": "C-AR2025", "loc": "主要会计数据"},
+    {"id": "C-OCF-2024", "cat": "fin", "key": "ocf", "metric": "经营活动现金流净额", "period": "2024", "value": -3.8, "unit": "亿元", "doc": "C-AR2025", "loc": "现金流量表"},
+    {"id": "C-OCF-2025", "cat": "fin", "key": "ocf", "metric": "经营活动现金流净额", "period": "2025", "value": -1.6, "unit": "亿元", "doc": "C-AR2025", "loc": "现金流量表"},
+    {"id": "C-RND-2024", "cat": "fin", "key": "rnd", "metric": "研发费用", "period": "2024", "value": 5.6, "unit": "亿元", "doc": "C-AR2025", "loc": "利润表"},
+    {"id": "C-RND-2025", "cat": "fin", "key": "rnd", "metric": "研发费用", "period": "2025", "value": 6.3, "unit": "亿元", "doc": "C-AR2025", "loc": "利润表"},
+    {"id": "C-DEBT-2024", "cat": "fin", "key": "debt_ratio", "metric": "资产负债率", "period": "2024", "value": 28.0, "unit": "%", "doc": "C-AR2025", "loc": "资产负债表"},
+    {"id": "C-DEBT-2025", "cat": "fin", "key": "debt_ratio", "metric": "资产负债率", "period": "2025", "value": 31.5, "unit": "%", "doc": "C-AR2025", "loc": "资产负债表"},
+    {"id": "C-CASH-2025", "cat": "fin", "key": "cash", "metric": "货币资金", "period": "2025", "value": 18.0, "unit": "亿元", "doc": "C-AR2025", "loc": "资产负债表"},
+    {"id": "C-SHARES", "cat": "val", "key": "shares", "metric": "总股本", "period": "2025", "value": 4.0, "unit": "亿股", "doc": "C-AR2025", "loc": "股本变动情况"},
+    {"id": "C-PRICE", "cat": "val", "key": "price", "metric": "股价", "period": "2026-06-30", "value": 58.0, "unit": "元", "doc": "C-MKT", "loc": "收盘价"},
+    {"id": "C-MSIZE", "cat": "ind", "key": "market_size", "metric": "行业市场规模", "period": "2025", "value": 1200.0, "unit": "亿元", "doc": "C-IND", "loc": "产业概览"},
+    {"id": "C-MGROW", "cat": "ind", "key": "market_growth", "metric": "行业规模增速", "period": "2025", "value": 20.0, "unit": "%", "doc": "C-IND", "loc": "产业概览"}
+  ],
+  "statements": [
+    {"id": "C-S1", "cat": "ind", "text": "创新药医保谈判与支付政策持续完善", "tone": "positive", "topic": "政策", "doc": "C-IND"},
+    {"id": "C-S2", "cat": "ind", "text": "同靶点在研管线增多，同类竞争加剧", "tone": "negative", "topic": "竞争", "doc": "C-IND"}
+  ]
+}
